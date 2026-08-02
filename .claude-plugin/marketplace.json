@@ -1,0 +1,11 @@
+{
+  "name": "hex-arch-marketplace",
+  "owner": { "name": "stiproot" },
+  "plugins": [
+    {
+      "name": "hex-arch",
+      "source": "./plugins/hex-arch",
+      "description": "Hexagonal Architecture (Ports & Adapters) skills: isolate the domain core behind ports, wire adapters in a composition root. Node today; other stacks join as sibling skills."
+    }
+  ]
+}

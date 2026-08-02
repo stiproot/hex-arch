@@ -1,0 +1,6 @@
+{
+  "name": "hex-arch",
+  "description": "Hexagonal Architecture (Ports & Adapters) skills: build or refactor services around an isolated domain core, with ports owned by the domain and adapters wired in a composition root. Ships the Node skill (hex-node-service) today; skills for other stacks join as siblings.",
+  "version": "0.1.0",
+  "author": { "name": "stiproot" }
+}
